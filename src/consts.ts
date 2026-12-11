@@ -1,8 +1,8 @@
 export const SITE = {
   title: "Rafael Coelho",
-  tagline: "Senior AI Engineer · Production AI Platforms · Agentic AI & MLOps",
+  tagline: "Senior AI Engineer · Agentic AI · IaC · MLOps",
   description:
-    "Senior AI Engineer designing and operating production AI, agentic RAG, MLOps, and Kubernetes platforms. Government-scale systems for citizens and public services.",
+    "Senior AI Engineer building production AI and agentic RAG platforms with Infrastructure as Code, Terraform/OpenTofu, Kubernetes, MLOps, and GitOps for public services.",
   url: "https://rafaelcoelho.pages.dev",
   author: "Rafael Coelho",
   location: "Brazil",

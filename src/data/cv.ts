@@ -21,7 +21,7 @@ export const CV = {
       org: "Self-directed",
       period: "February 2026 – Present",
       bullets: [
-        "Built COELHO Nexus, a Kubernetes-native agentic AI platform, with a self-learning model router, evaluation-gated workflows, 18 Terraform modules, and end-to-end observability across its three production apps.",
+        "Built the July 2026 COELHO Nexus v1 (three AI apps, adaptive model routing), then published the December release focused on evidence-grounded book and video search. Designed 18 IaC modules across six layers with Terraform/OpenTofu and Terragrunt; deployed on Kubernetes through Helm and Argo CD, with end-to-end observability.",
         "Built COELHO RealTime for fraud detection, delivery-time prediction, and customer segmentation, combining River incremental learning and CatBoost/scikit-learn batch models across Kafka, Spark, and Delta Lake. Delivered GitOps, 50+ Prometheus metrics, and 11 Grafana dashboards.",
       ],
     },
