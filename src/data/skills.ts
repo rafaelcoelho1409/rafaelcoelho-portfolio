@@ -485,7 +485,7 @@ export const SKILLS: SkillCategory[] = [
       {
         name: "AWS",
         docs: "https://docs.aws.amazon.com/",
-        logo: DEVICON("amazonwebservices", "original-wordmark"),
+        logo: "/skills/aws.png",
       },
       {
         name: "Azure",
@@ -513,14 +513,19 @@ export const SKILLS: SkillCategory[] = [
         logo: "/skills/redis.svg",
       },
       {
+        name: "Valkey",
+        docs: "https://valkey.io/topics/",
+        logo: "/skills/valkey.svg",
+      },
+      {
         name: "Elasticsearch",
         docs: "https://www.elastic.co/docs",
         logo: "/skills/elasticsearch.svg",
       },
       {
-        name: "MinIO",
-        docs: "https://min.io/docs/minio/linux/index.html",
-        logo: "/skills/minio.png",
+        name: "RustFS",
+        docs: "https://docs.rustfs.com/en",
+        logo: "/skills/rustfs.svg",
       },
     ],
   },

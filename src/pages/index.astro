@@ -5,7 +5,7 @@ import ProjectCard from "../components/ProjectCard.astro";
 import PostCard from "../components/PostCard.astro";
 import { getCollection } from "astro:content";
 import { Image } from "astro:assets";
-import portrait from "../assets/photos/profile1.png";
+import portrait from "../assets/photos/profile.png";
 import { SITE, HOME_METRICS } from "../consts";
 
 const allWork = (await getCollection("work", ({ data }) => !data.draft)).sort(
@@ -63,9 +63,8 @@ const recentPosts = (await getCollection("writing", ({ data }) => !data.draft))
             Across Brazilian state-government engagements, I built four
             production ML/MLOps platforms, each on Kubernetes with CI/CD and
             full observability. They included an hourly Delta Lake/ALS
-            recommender for 1.4M+ citizens and 7.7M+ interactions (&lt;100ms
-            FastAPI inference); Portuguese-BERT/Qdrant job matching with automatic
-            citizen notifications; and a billable, multi-tenant speech API
+            recommender with sub-100ms FastAPI inference; Portuguese-BERT/Qdrant
+            job matching with automatic citizen notifications; and a billable, multi-tenant speech API
             abstracting AWS, Google Cloud, and OpenAI as interchangeable
             providers for STT, TTS, and conversational voice AI, load-tested
             for p50/p95/p99 latency and concurrency. A Whisper/Kokoro prototype
